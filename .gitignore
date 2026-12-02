@@ -3,6 +3,8 @@ __pycache__/
 *.py[codz]
 *$py.class
 
+src/john_robotics/envs/*
+
 # C extensions
 *.so
 
@@ -221,3 +223,26 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+cat >> .gitignore <<'EOF'
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Training artifacts
+logs/
+policies/
+wandb/
+*.pt
+*.pth
+*.onnx
+
+# Build artifacts
+build/
+dist/
+EOF
